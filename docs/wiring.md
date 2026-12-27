@@ -14,9 +14,9 @@ Unplug the USB cable before changing any wire. Use 3V3, never 5V.
 | IR emission | S | 100 ohm resistor, then GPIO 26 |
 | IR emission | middle | not connected |
 | IR emission | - | GND |
-| IR receiver | S | GPIO 27 |
-| IR receiver | + | 3V3 |
-| IR receiver | - | GND |
+| IR receiver | G (left) | GND |
+| IR receiver | R (middle) | 3V3 |
+| IR receiver | Y (right) | GPIO 27 |
 
 **Not confirmed yet:** which physical pin on the IR receiver is S, + and -. Do not power it until this is settled.
 
