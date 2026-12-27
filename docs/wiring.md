@@ -18,8 +18,6 @@ Unplug the USB cable before changing any wire. Use 3V3, never 5V.
 | IR receiver | R (middle) | 3V3 |
 | IR receiver | Y (right) | GPIO 27 |
 
-**Not confirmed yet:** which physical pin on the IR receiver is S, + and -. Do not power it until this is settled.
-
 On the motion sensor, ECL and EDA are not SCL and SDA. Leave them empty.
 
 ## Expected TV codes (Samsung UN50F5500AF)
