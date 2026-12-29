@@ -10,10 +10,9 @@
   Wiring (power every module from 3V3, never 5V):
     Motion sensor (MPU-9250/6500/9255 board)
                  VCC -> 3V3   GND -> GND   SDA -> GPIO 21   SCL -> GPIO 22
-    IR receiver  +   -> 3V3   -   -> GND   S   -> GPIO 27
-                 (confirm which pin is which before powering it)
-    IR emitter                -   -> GND   S   -> 100 ohm resistor -> GPIO 26
-    Button       +   -> 3V3   -   -> GND   S   -> GPIO 25
+    IR receiver  R   -> 3V3   G   -> GND   Y   -> GPIO 19
+    IR emitter                -   -> GND   S   -> 100 ohm resistor -> GPIO 23
+    Button       +   -> 3V3   -   -> GND   S   -> GPIO 18
 
   Serial Monitor at 115200 baud. Commands:
     L = learn a gesture    P = print what is saved    C = clear everything
@@ -24,11 +23,11 @@
 
 const int PIN_SDA = 21;
 const int PIN_SCL = 22;
-const int PIN_BUTTON = 25;
-const int PIN_IR_SEND = 26;
-const int PIN_IR_RECV = 27;
+const int PIN_BUTTON = 18;
+const int PIN_IR_SEND = 23;
+const int PIN_IR_RECV = 19;
 
-#define IR_SEND_PIN 26
+#define IR_SEND_PIN 23
 #include <IRremote.hpp>
 
 // ---------- Settings you can tune ----------

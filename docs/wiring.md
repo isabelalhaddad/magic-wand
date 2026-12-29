@@ -8,15 +8,15 @@ Unplug the USB cable before changing any wire. Use 3V3, never 5V.
 | Motion sensor | GND | GND |
 | Motion sensor | SDA | GPIO 21 |
 | Motion sensor | SCL | GPIO 22 |
-| Button | S | GPIO 25 |
+| Button | S | GPIO 18 |
 | Button | middle (+) | 3V3 |
 | Button | - | GND |
-| IR emission | S | 100 ohm resistor, then GPIO 26 |
+| IR emission | S | 100 ohm resistor, then GPIO 23 |
 | IR emission | middle | not connected |
 | IR emission | - | GND |
 | IR receiver | G (left) | GND |
 | IR receiver | R (middle) | 3V3 |
-| IR receiver | Y (right) | GPIO 27 |
+| IR receiver | Y (right) | GPIO 19 |
 
 On the motion sensor, ECL and EDA are not SCL and SDA. Leave them empty.
 
